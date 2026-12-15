@@ -30,3 +30,6 @@ The backend defaults to port 3000; the frontend typically uses 5173. Configure t
 
 ## Status
 Unfinished prototype. Database provisioning, authentication integration, testing and production hardening require further work. The default branch is `prototype`.
+
+## Database provisioning
+The MySQL pool now reads DB_HOST, DB_PORT, DB_USER, DB_PASSWORD and DB_NAME from the environment. Copy `.env.example` to `.env` and import a schema-only task_management export into a fresh database. The schema includes boards, memberships, lists, cards, checklists, assignments, attachments, comments, labels, activity logs, notifications and users.
